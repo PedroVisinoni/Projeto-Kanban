@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quadro Kanban de Tarefas</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <header>
+    <h1>Quadro Kanban de Tarefas</h1>
+  </header>
+
+  <main>
+    <section class="painel formulario">
+      <h2 id="tituloForm">Nova tarefa</h2>
+      <form id="formTarefa" novalidate>
+        <label class="campo titulo">Título
+          <input type="text" id="titulo">
+        </label>
+        <label class="campo descricao">Descrição
+          <input type="text" id="descricao">
+        </label>
+        <label class="campo prioridade">Prioridade
+          <select id="prioridade">
+            <option value="">Selecione</option>
+            <option value="baixa">Baixa</option>
+            <option value="media">Média</option>
+            <option value="alta">Alta</option>
+          </select>
+        </label>
+        <label class="campo prazo">Prazo para conclusão
+          <input type="date" id="prazo">
+        </label>
+        <button type="submit" id="btSalvar" class="principal">Cadastrar</button>
+      </form>
+      <p id="erro" class="erro"></p>
+    </section>
+
+    <section class="quadro" id="quadro"></section>
+
+    <section class="painel grafico-painel">
+      <h2>Distribuição das tarefas</h2>
+      <div class="grafico">
+        <canvas id="grafico"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="JS/script.js"></script>
+</body>
+</html>
